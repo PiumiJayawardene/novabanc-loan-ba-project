@@ -5,9 +5,9 @@
 |-------|--------|
 | Project Title | Digital Transformation of Personal Loan Application Process |
 | Project Sponsor | Chief Operating Officer — NovaBanc Plc |
-| Business Analyst | [Your Name] |
-| Project Manager | [Your Name] |
-| Date Initiated | [Today's Date] |
+| Business Analyst | Piumi Jayawardene |
+| Project Manager | Piumi Jayawardene |
+| Date Initiated | 10.05.2026 |
 | Version | 1.0 — Approved |
 | Classification | Internal — Confidential |
 
@@ -147,7 +147,7 @@ The BA phase will be considered complete when:
 
 | Role | Name | Decision | Date |
 |------|------|----------|------|
-| COO / Sponsor | James Hartley | ☐ Approved | ________ |
-| Head of Retail Lending | Priya Nair | ☐ Approved | ________ |
-| IT Architecture Director | Tom Fielding | ☐ Approved | ________ |
-| Business Analyst | [Your Name] | ☐ Committed | ________ |
+| COO / Sponsor | James Hartley | ☐ Approved | 20.05.2026 |
+| Head of Retail Lending | Priya Nair | ☐ Approved | 20.05.2026 |
+| IT Architecture Director | Tom Fielding | ☐ Approved | 20.05.2026 |
+| Business Analyst | Piumi Jayawardene | ☐ Committed | 15.05.2026 |
